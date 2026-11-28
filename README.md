@@ -222,6 +222,9 @@ I also explore how AI and automation can improve business operations, customer e
 
 ![Google Trends](https://img.shields.io/badge/Google_Trends-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Meta](https://img.shields.io/badge/Meta_Business_Suite-0668E1?style=for-the-badge&logo=meta&logoColor=white)
+![Instagram Insights](https://img.shields.io/badge/Instagram_Insights-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![Metricool](https://img.shields.io/badge/Metricool-2E6BF6?style=for-the-badge)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 ### Project Management & Development Tools
@@ -409,7 +412,7 @@ I combine MIS knowledge with digital marketing practices to support business gro
 - Social media insights and performance review
 - AI-assisted marketing research and automation
 
-**Tools:** Canva · Meta Business Suite · Instagram Insights · LinkedIn Analytics · CapCut · Google Trends · Gemini · n8n
+**Tools:** Canva · CapCut · Metricool · Meta Business Suite · Instagram Insights · LinkedIn Analytics · Google Trends · Gemini · n8n
 
 ---
 
