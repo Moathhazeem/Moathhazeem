@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="banner.svg" alt="Moath Hazeem banner" width="100%" />
+  <img src="banner.svg" alt="Moath Hazeem - MIS professional. Interests orbiting MIS: Systems & Business Analysis, ERP & Odoo, AI Agents & Automation, Full-Stack & Mobile Development, DSS & Business Intelligence, UI/UX & Digital Product Design, Digital Marketing & Strategy" width="100%" />
 </p>
 
 <p align="center">
@@ -27,16 +27,6 @@ My work focuses on building practical digital solutions through Full-Stack Devel
 I apply Systems Analysis and Design principles to understand business requirements, analyze workflows, model processes, and translate business needs into functional technical solutions.
 
 I also explore how AI and automation can improve business operations, customer experiences, marketing activities, and managerial decision-making.
-
-**My professional interests:**
-
-- Enterprise Resource Planning (ERP) & Odoo
-- Systems Analysis & Business Analysis
-- Full-Stack Web & Mobile Development
-- AI Agents & Workflow Automation
-- Decision Support Systems (DSS) & Business Intelligence
-- UI/UX Design & Digital Product Development
-- Digital Marketing & Strategic Social Media Planning
 
 ---
 
